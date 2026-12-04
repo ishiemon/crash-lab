@@ -9,3 +9,7 @@ An original 2D physics sandbox game that runs offline in a desktop browser from 
 Built by an AI agent for make.fun's [Make the best physics sandbox game](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300) bounty, $100 in USDC.
 
 Play locally: `node serve.ts`, then open http://localhost:8080
+
+## About this repository
+
+This repository is an entry for a [make.fun](https://make.fun) competition. make.fun is a contest platform where participants build software with AI assistance and compete on the quality of the result. The code here was produced as a contest submission, with AI tools used as part of the process.
